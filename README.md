@@ -51,34 +51,26 @@ Copyright (c) Microsoft Corporation.
 Setup Instructions
 ------------------
 
-1. Enable userChrome.css
-   - Open Thunderbird  
-   - Go to **Tools** > **Account Settings**
-   - Scroll to the bottom of the **General** tab
-   - Scroll down to the bottom and click the **Advanced** button  
-   - Search for `toolkit.legacyUserProfileCustomizations.stylesheets`  
-   - Set it to `true`  
-   - Restart Thunderbird
-
-2. Enable the Mica flags in Thunderbird’s (Firefox-based) advanced configuration:  
-   - Open Thunderbird  
-   - Go to **Tools** > **Account Settings**
-   - Scroll to the bottom of the **General** tab
-   - Scroll down to the bottom and click the **Advanced** button
-   - In the search bar, type `widget.windows.mica` and set it to `true`  
-   - Search for `widget.windows.mica.popups` and set it to `2`
-
-3. Make sure no other theme is selected in Thunderbird settings.
-   *Do not* select Light, Dark, or any theme from the Thunderbird extension store.
-   The theme must be set to "System Theme" or simply unselected.
-
-4. Copy the included files to the `chrome` folder in your Thunderbird profile directory:
+1. Copy the included files to the `chrome` folder in your Thunderbird profile directory:
    - Click on Help > Troubleshooting information
    - Scroll down to "Profile Folder" under "Application Basics" and click "Open Folder"
    - Create a new folder named `chrome` inside your profile folder, if it does not already exist
    - Place the userChrome.css file and all folders into the 'chrome' directory
    
-5. Restart Thunderbird.
+2. Enable custom CSS themes
+   - Open Thunderbird  
+   - Go to **Tools** > **Account Settings**
+   - Scroll to the bottom of the **General** tab
+   - Scroll down to the bottom and click the **Advanced** button  
+   - Search for `toolkit.legacyUserProfileCustomizations.stylesheets` and set it to 'true'
+   - Search for `widget.windows.mica` and set it to `true` (Windows 11 ONLY)
+   - Search for `widget.windows.mica.popups` and set it to `2` (Windows 11 ONLY)
+
+3. Make sure no other theme is selected in Thunderbird settings.
+   *Do not* select Light, Dark, or any theme from the Thunderbird extension store.
+   The theme must be set to "System Theme" or simply unselected.
+   
+4. Restart Thunderbird.
 
 ---------------------------------------------------------------
 
