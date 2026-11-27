@@ -53,16 +53,18 @@ Setup Instructions
 
 1. Enable userChrome.css
    - Open Thunderbird  
-   - Go to **Settings** > **General**  
-   - Click **Config Editor…** under **Advanced**  
+   - Go to **Tools** > **Account Settings**
+   - Scroll to the bottom of the **General** tab
+   - Scroll down to the bottom and click the **Advanced** button  
    - Search for `toolkit.legacyUserProfileCustomizations.stylesheets`  
    - Set it to `true`  
    - Restart Thunderbird
 
 2. Enable the Mica flags in Thunderbird’s (Firefox-based) advanced configuration:  
    - Open Thunderbird  
-   - Go to **Settings** > **General**  
-   - Scroll down and click **Config Editor…** under **Advanced**  
+   - Go to **Tools** > **Account Settings**
+   - Scroll to the bottom of the **General** tab
+   - Scroll down to the bottom and click the **Advanced** button
    - In the search bar, type `widget.windows.mica` and set it to `true`  
    - Search for `widget.windows.mica.popups` and set it to `2`
 
