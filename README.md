@@ -54,7 +54,7 @@ Setup Instructions
 1. Copy the included files to the `chrome` folder in your Thunderbird profile directory:
    - Click on Help > Troubleshooting information
    - Scroll down to "Profile Folder" under "Application Basics" and click "Open Folder"
-   - Create a new folder named `chrome` inside your profile folder, if it does not already exist
+   - Create a new folder named `chrome` inside this folder, if it does not already exist
    - Place the userChrome.css file and all folders into the 'chrome' directory
    
 2. Enable custom CSS themes
