@@ -62,7 +62,7 @@ Setup Instructions
    - Go to **Tools** > **Account Settings**
    - Scroll to the bottom of the **General** tab
    - Scroll down to the bottom and click the **Advanced** button  
-   - Search for `toolkit.legacyUserProfileCustomizations.stylesheets` and set it to 'true'
+   - Search for `toolkit.legacyUserProfileCustomizations.stylesheets` and set it to `true`
    - Search for `widget.windows.mica` and set it to `true` (Windows 11 ONLY)
    - Search for `widget.windows.mica.popups` and set it to `2` (Windows 11 ONLY)
 
