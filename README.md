@@ -1,5 +1,6 @@
 # FluentBird
-
+> [!IMPORTANT]
+> **Also check out [FluentFox](https://github.com/Deathbyteacup/fluentfox)**: Fluent Design and Mica for Firefox, in the style of Microsoft Edge.
 <p align="center">
   <picture>
     <source srcset="https://www.dannyking.co.uk/github/fluentbird-logo dark.png?cb=1" media="(prefers-color-scheme: dark)">
