@@ -1,5 +1,5 @@
 # FluentBird
-> [!IMPORTANT]
+> [!NOTE]
 > **Also check out [FluentFox](https://github.com/Deathbyteacup/fluentfox)**: Fluent Design and Mica for Firefox, in the style of Microsoft Edge.
 <p align="center">
   <picture>
