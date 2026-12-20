@@ -3,9 +3,9 @@
 > **Also check out [FluentFox](https://github.com/Deathbyteacup/fluentfox)**: Fluent Design and Mica for Firefox, in the style of Microsoft Edge.
 <p align="center">
   <picture>
-    <source srcset="https://www.dannyking.co.uk/github/fluentbird-logo dark.png?cb=1" media="(prefers-color-scheme: dark)">
-    <source srcset="https://www.dannyking.co.uk/github/fluentbird-logo.png?cb=1" media="(prefers-color-scheme: light)">
-    <img src="https://www.dannyking.co.uk/github/fluentbird-logo.png" alt="FluentBird Logo" style="width:50%;">
+    <source srcset="https://www.dannyking.co.uk/github/fluentbird-logo-dark-2.png?cb=1" media="(prefers-color-scheme: dark)">
+    <source srcset="https://www.dannyking.co.uk/github/fluentbird-logo-light-2.png?cb=1" media="(prefers-color-scheme: light)">
+    <img src="https://www.dannyking.co.uk/github/fluentbird-logo-light-2.png" alt="FluentBird Logo" style="width:50%;">
   </picture>
 </p>
 
@@ -16,7 +16,7 @@ Created by Danny King - www.dannyking.co.uk
 Released under the MIT License
 
 <p align="center">
-  <img src="https://www.dannyking.co.uk/github/fluentbird-preview.png" alt="FluentBird Screenshot" style="width:90%;">
+  <img src="https://www.dannyking.co.uk/github/fluent-preview-2.png" alt="FluentBird Screenshot" style="width:90%;">
 </p>
 
 ---------------------------------------------------------------
@@ -31,15 +31,36 @@ There may be some bugs and issues, specifically when using operating systems oth
 If reporting an issue, please use the report templates, including the OS and version you're using, the version of Thunderbird, and any specific settings related to the bug. 
 Thanks!
 
-1.2.0 Release Notes
+2.0.0 Release Notes
 --------
-- Fixed: removed the stray line between adjacent collapsed group headers (e.g. "Today" and "Past 7 days")
-- Fixed: extra padding no longer appears under the next group after collapsing one
-- Fixed: the group header card no longer grows taller than its 30px band and gets overlaid by other rows
-- Fixed: group headers are excluded from the "subject indent for rows with replies" rule, so a recycled row can no longer indent a header label
-- Fixed: unread senders names now appear bold on the mail card
-- Added: unread messages have a light blue background that persists across restarts and folder changes and clears when the message is read
-- Added: unread messages have a new left accent color
+FluentBird 2.0 has arrived, this is a major update to the theme with brand new icons and deeper styling that goes further than the previous versions. It now includes Fluent styling app-wide.
+As this is a major update, please download all icons, and note there is now a new userContent.css file that must also be included.
+
+- Added: Fluent icons in right-click menus across Thunderbird, including mail, folders, compose, address book, calendar, tasks, chat and the menu bar
+- Added: On/off menu items like Favourite Folder and Menu Bar show a Fluent icon that turns blue and filled when on
+- Added: Acrylic right-click menus and drop-downs (Windows 11)
+- Added: Mica on the folder list and the Calendar, Tasks and Chat sidebars (Windows 11)
+- Added: Fluent icons replace Thunderbird's built-in icons throughout the app
+- Added: Full-colour Fluent tab icons
+- Added: Fluent icons on the Account Central page
+- Added: Fluent styling for Settings, Account Settings and Add-ons
+- Improved: Right-click menus redesigned with rounded corners, roomier items, subtle hover and cleaner dividers
+- Improved: Unread emails now have a blue sender name, blue accent bar and bold subject and date
+- Improved: The message list now has full-width white rows, single dividers and a soft grey background
+- Improved: The message counter at the top of the current folder / inbox is now a small, stylish pill beside the folder name
+- Improved: Quick Filter design refined, now shows when it's on with a filled blue icon instead of a seperate indicator
+- Improved: New mail window redesigned with Fluent icons, Fluent text fields, tidier spacing, an a minimalist header area and a filled blue Send button
+- Improved: Address book now uses Fluent icons, with rounded rows and a selection marker
+- Improved: Calendar has a Fluent Day/Week/Month switcher, rounded events and Fluent icons
+- Improved: Tasks restyled with round completion circles, larger rows and better spacing
+- Improved: Task filters are better spaced
+- Improved: Chat has rounded rows, a subtle selection and a Fluent message box
+- Improved: Segoe UI Variable font and Fluent's text sizes have been applied throughout
+- Improved: Fluent blue accent, neutral greys, consistent rounded corners, smooth hover effects and keyboard focus rings across the app
+- Improved: Selected folders show a Windows 11-style blue marker
+- Improved: Notice bars above emails (like the privacy notice) now have fluent icons, and the appearence refined
+- Improved: Dark mode improved - icons are bright and readable, and sidebars stay distinct from the rest of the window when it isn't focused
+- Fixed: Text in the main window no longer looks faded
 
 Credits
 --------
