@@ -1,0 +1,4 @@
+Icons named ic_fluent_*_20_regular.svg are from Fluent UI System Icons
+(@fluentui/svg-icons 1.1.348), Copyright (c) Microsoft Corporation.
+Licensed under the MIT License:
+https://github.com/microsoft/fluentui-system-icons/blob/main/LICENSE
