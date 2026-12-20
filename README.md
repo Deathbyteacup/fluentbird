@@ -16,7 +16,7 @@ Created by Danny King - www.dannyking.co.uk
 Released under the MIT License
 
 <p align="center">
-  <img src="https://www.dannyking.co.uk/github/fluent-preview-2.png" alt="FluentBird Screenshot" style="width:90%;">
+  <img src="https://www.dannyking.co.uk/github/fluent-preview-2a.png" alt="FluentBird Screenshot" style="width:90%;">
 </p>
 
 ---------------------------------------------------------------
