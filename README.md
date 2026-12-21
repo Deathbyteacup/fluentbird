@@ -1,6 +1,6 @@
 # FluentBird
 > [!NOTE]
-> **Also check out [FluentFox](https://github.com/Deathbyteacup/fluentfox)**: Fluent Design and Mica for Firefox, in the style of Microsoft Edge.
+> **Also check out [FluentFox](https://github.com/Deathbyteacup/fluentfox)**: Fluent Design and Mica / Acrylic for Firefox.
 <p align="center">
   <picture>
     <source srcset="https://www.dannyking.co.uk/github/fluentbird-logo-dark-2.png?cb=1" media="(prefers-color-scheme: dark)">
@@ -9,7 +9,7 @@
   </picture>
 </p>
 
-FluentBird is a userChrome.css theme for Mozilla Thunderbird, that implemenets Windows 11 Fluent Design and Mica transparency materials.
+FluentBird is a userChrome.css theme for Mozilla Thunderbird, that implemenets Windows 11 Fluent Design and Mica / Acrylic transparency materials.
 
 Created by Danny King - www.dannyking.co.uk
 
