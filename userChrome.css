@@ -100,6 +100,10 @@
 	/* Fluent elevation */
 	--fb-shadow-2: 0 0 2px rgba(0, 0, 0, 0.12), 0 1px 2px rgba(0, 0, 0, 0.14);
 	--fb-shadow-4: 0 0 2px rgba(0, 0, 0, 0.12), 0 2px 4px rgba(0, 0, 0, 0.14);
+    
+    /* Fade-y fade at startup */
+    --fb-startup-delay: 1.3s;
+	--fb-startup-fade: 250ms;
 
 }
 
@@ -3373,6 +3377,91 @@ tr[data-properties~="new"]:not([data-properties~="replied"], [data-properties~="
 	#folderTree > li:first-of-type > :not(ul) * {
 		border-block-color: transparent !important;
 		box-shadow: none !important;
+	}
+}
+
+
+/* =====================================================
+   START-UP FADE
+   ===================================================== */
+
+@keyframes fb-fade-in {
+	from { opacity: 0; }
+	to { opacity: 1; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+	/* Main window: hidden while Thunderbird sets up, then fades in */
+		#messengerWindow > body {
+		animation: fb-fade-in var(--fb-startup-fade) cubic-bezier(0.33, 0, 0.67, 1) var(--fb-startup-delay) backwards;
+	}
+}
+
+/* Windows 11 / Fluent 2 spinner (values from Fluent's Spinner component) */
+@keyframes fb-spin {
+	to { rotate: 360deg; }
+}
+
+@keyframes fb-spinner-tail {
+	0% { transform: rotate(-135deg); }
+	50% { transform: rotate(0deg); }
+	100% { transform: rotate(225deg); }
+}
+
+@keyframes fb-spinner-tail-a {
+	0% { transform: rotate(0deg); }
+	50% { transform: rotate(105deg); }
+	100% { transform: rotate(0deg); }
+}
+
+@keyframes fb-spinner-tail-b {
+	0% { transform: rotate(0deg); }
+	50% { transform: rotate(225deg); }
+	100% { transform: rotate(0deg); }
+}
+
+@keyframes fb-fade-out {
+	to { opacity: 0; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+	/* Loading spinner while the window is hidden */
+	#messengerWindow > head {
+		--fb-spinner-stroke: 3px;
+		display: block !important;
+		position: fixed;
+		inset: 0;
+		z-index: 2147483647;
+		margin: auto;
+		width: 32px;
+		height: 32px;
+		color: var(--fb-accent);
+		pointer-events: none;
+		mask-image:
+			radial-gradient(closest-side, transparent calc(100% - var(--fb-spinner-stroke) - 1px), white calc(100% - var(--fb-spinner-stroke)) calc(100% - 1px), transparent 100%),
+			conic-gradient(transparent 105deg, white 105deg);
+		mask-composite: intersect;
+		animation:
+			fb-spin 1.5s linear 2,
+			fb-spinner-tail 1.5s cubic-bezier(0.33, 0, 0.67, 1) 2,
+			fb-fade-out var(--fb-startup-fade) cubic-bezier(0.33, 0, 0.67, 1) var(--fb-startup-delay) forwards;
+	}
+
+	#messengerWindow > head > * {
+		display: none !important;
+	}
+
+	#messengerWindow > head::before,
+	#messengerWindow > head::after {
+		content: "";
+		position: absolute;
+		inset: 0;
+		background-image: conic-gradient(currentColor 135deg, transparent 135deg);
+		animation: fb-spinner-tail-a 1.5s cubic-bezier(0.33, 0, 0.67, 1) 2;
+	}
+
+	#messengerWindow > head::after {
+		animation-name: fb-spinner-tail-b;
 	}
 }
 
