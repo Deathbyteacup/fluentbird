@@ -31,6 +31,13 @@ There may be some bugs and issues, specifically when using operating systems oth
 If reporting an issue, please use the report templates, including the OS and version you're using, the version of Thunderbird, and any specific settings related to the bug. 
 Thanks!
 
+2.0.1 Release Notes
+--------
+- NEW: Added dynamic loading animation and graceful fade-in on app start, hiding various window-redraws, using Windows 11 loading throbber.
+- Fixed: Add Account button in Account Settings now shows a white icon
+- Added: Fluent icons for the remaining menu bar items, including the Events and Tasks and Help menus
+- Added: Fluent icons for Customize in the message header More menu and Hide Message List Header
+
 2.0.0 Release Notes
 --------
 FluentBird 2.0 has arrived, this is a major update to the theme with brand new icons and deeper styling that goes further than the previous versions. It now includes Fluent styling app-wide.
