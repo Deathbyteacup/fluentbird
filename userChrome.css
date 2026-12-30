@@ -1,6 +1,6 @@
 /* FLUENTBIRD - A FLUENT DESIGN THEME FOR THUNDERBIRD  */
 /*     Created by Danny King - www.dannyking.co.uk     */
-/*                   v2.0.0 RELEASE                    */
+/*                   v2.0.1 RELEASE                    */
 /*        DISTRIBUTED UNDER THE MIT LICENSE            */
 /*  Menu icons: Fluent UI System Icons (Microsoft, MIT) */
 
@@ -101,9 +101,10 @@
 	--fb-shadow-2: 0 0 2px rgba(0, 0, 0, 0.12), 0 1px 2px rgba(0, 0, 0, 0.14);
 	--fb-shadow-4: 0 0 2px rgba(0, 0, 0, 0.12), 0 2px 4px rgba(0, 0, 0, 0.14);
     
-    /* Fade-y fade at startup */
-    --fb-startup-delay: 1.3s;
+	/* Start-up: wait after the last folder opens, fade length, longest wait */
+	--fb-startup-settle: 150ms;
 	--fb-startup-fade: 250ms;
+	--fb-startup-timeout: 4s;
 
 }
 
@@ -2095,6 +2096,51 @@ menupopup {
 :is(#threadPaneCardsView) { --fb-mi: url("Icons/ic_fluent_apps_list_20_regular.svg"); --fb-mi-on: url("Icons/ic_fluent_apps_list_20_filled.svg"); }
 
 
+/* Menu bar, Events and Tasks, Help */
+:is(#menu_compactFolder) { --fb-mi: url("Icons/ic_fluent_broom_20_regular.svg"); }
+:is(#menu_properties) { --fb-mi: url("Icons/ic_fluent_info_20_regular.svg"); }
+:is(#menu_Toolbars) { --fb-mi: url("Icons/ic_fluent_window_header_horizontal_20_regular.svg"); }
+:is(#menu_FolderViews) { --fb-mi: url("Icons/ic_fluent_folder_20_regular.svg"); }
+:is(#menu_uiDensity) { --fb-mi: url("Icons/ic_fluent_text_line_spacing_20_regular.svg"); }
+:is(#calTodayPaneMenu) { --fb-mi: url("Icons/ic_fluent_panel_right_20_regular.svg"); }
+:is(#calCalendarMenu) { --fb-mi: url("Icons/ic_fluent_calendar_ltr_20_regular.svg"); }
+:is(#calTasksMenu) { --fb-mi: url("Icons/ic_fluent_task_list_ltr_20_regular.svg"); }
+:is(#calNewEvent2) { --fb-mi: url("Icons/ic_fluent_calendar_add_20_regular.svg"); }
+:is(#calNewTask2) { --fb-mi: url("Icons/ic_fluent_task_list_add_20_regular.svg"); }
+:is(#calMenuSwitchToCalendar) { --fb-mi: url("Icons/ic_fluent_calendar_ltr_20_regular.svg"); }
+:is(#calMenuSwitchToTask) { --fb-mi: url("Icons/ic_fluent_task_list_ltr_20_regular.svg"); }
+:is(#calExportCalendar) { --fb-mi: url("Icons/ic_fluent_arrow_export_ltr_20_regular.svg"); }
+:is(#calImportCalendar) { --fb-mi: url("Icons/ic_fluent_arrow_import_20_regular.svg"); }
+:is(#calPublishCalendar) { --fb-mi: url("Icons/ic_fluent_cloud_arrow_up_20_regular.svg"); }
+:is(#calDeleteSelectedCalendar) { --fb-mi: url("Icons/ic_fluent_delete_20_regular.svg"); }
+:is(#calTaskActionsMarkCompletedMenuitem) { --fb-mi: url("Icons/ic_fluent_checkmark_circle_20_regular.svg"); }
+:is(#calTaskActionsProgressMenuitem) { --fb-mi: url("Icons/ic_fluent_circle_half_fill_20_regular.svg"); }
+:is(#calTaskActionsPriorityMenuitem) { --fb-mi: url("Icons/ic_fluent_important_20_regular.svg"); }
+:is(#calTaskActionsPostponeMenuitem, #calTaskActionsPostponeMenu-1hour, #calTaskActionsPostponeMenu-1day, #calTaskActionsPostponeMenu-1week) { --fb-mi: url("Icons/ic_fluent_snooze_20_regular.svg"); }
+:is(#menu_openHelp) { --fb-mi: url("Icons/ic_fluent_question_circle_20_regular.svg"); }
+:is(#menu_openReleaseHelp) { --fb-mi: url("Icons/ic_fluent_document_text_20_regular.svg"); }
+:is(#menu_keyboardShortcuts) { --fb-mi: url("Icons/ic_fluent_keyboard_20_regular.svg"); }
+:is(#getInvolved) { --fb-mi: url("Icons/ic_fluent_handshake_20_regular.svg"); }
+:is(#donationsPage) { --fb-mi: url("Icons/ic_fluent_heart_20_regular.svg"); }
+:is(#feedbackPage) { --fb-mi: url("Icons/ic_fluent_person_feedback_20_regular.svg"); }
+:is(#helpTroubleshootMode) { --fb-mi: url("Icons/ic_fluent_wrench_20_regular.svg"); }
+:is(#aboutsupport_open) { --fb-mi: url("Icons/ic_fluent_clipboard_pulse_20_regular.svg"); }
+:is(#aboutName) { --fb-mi: url("Icons/ic_fluent_info_20_regular.svg"); }
+:is(#messageHeaderMoreMenuCustomize) { --fb-mi: url("Icons/ic_fluent_paint_brush_20_regular.svg"); }
+:is([data-l10n-id="thread-pane-header-context-hide"]) { --fb-mi: url("Icons/ic_fluent_eye_off_20_regular.svg"); }
+:is(#menu_favoriteFolder, #menu_favoriteFolders) { --fb-mi: url("Icons/ic_fluent_star_20_regular.svg"); --fb-mi-on: url("Icons/ic_fluent_star_20_filled.svg"); }
+:is(menuitem[toolbarid]) { --fb-mi: url("Icons/ic_fluent_window_header_horizontal_20_regular.svg"); --fb-mi-on: url("Icons/ic_fluent_window_header_horizontal_20_filled.svg"); }
+:is(#menu_toggleFolderHeader) { --fb-mi: url("Icons/ic_fluent_window_header_horizontal_20_regular.svg"); --fb-mi-on: url("Icons/ic_fluent_window_header_horizontal_20_filled.svg"); }
+:is(#menu_allFolders) { --fb-mi: url("Icons/ic_fluent_folder_20_regular.svg"); --fb-mi-on: url("Icons/ic_fluent_folder_20_filled.svg"); }
+:is(#menu_smartFolders) { --fb-mi: url("Icons/ic_fluent_folder_multiple_20_regular.svg"); --fb-mi-on: url("Icons/ic_fluent_folder_multiple_20_filled.svg"); }
+:is(#menu_unreadFolders) { --fb-mi: url("Icons/ic_fluent_mail_unread_20_regular.svg"); --fb-mi-on: url("Icons/ic_fluent_mail_unread_20_filled.svg"); }
+:is(#menu_recentFolders) { --fb-mi: url("Icons/ic_fluent_history_20_regular.svg"); --fb-mi-on: url("Icons/ic_fluent_history_20_filled.svg"); }
+:is(#menu_tags) { --fb-mi: url("Icons/ic_fluent_tag_20_regular.svg"); --fb-mi-on: url("Icons/ic_fluent_tag_20_filled.svg"); }
+:is(#calShowTodayPane-2) { --fb-mi: url("Icons/ic_fluent_panel_right_20_regular.svg"); --fb-mi-on: url("Icons/ic_fluent_panel_right_20_filled.svg"); }
+:is(#calShowUnifinder) { --fb-mi: url("Icons/ic_fluent_search_20_regular.svg"); --fb-mi-on: url("Icons/ic_fluent_search_20_filled.svg"); }
+:is(#killThread, #killSubthread) { --fb-mi: url("Icons/ic_fluent_eye_off_20_regular.svg"); --fb-mi-on: url("Icons/ic_fluent_eye_off_20_filled.svg"); }
+:is(#watchThread) { --fb-mi: url("Icons/ic_fluent_eye_20_regular.svg"); --fb-mi-on: url("Icons/ic_fluent_eye_20_filled.svg"); }
+
 /* =====================================================
    THUNDERBIRD-WIDE FLUENT BASE
    ===================================================== */
@@ -3385,19 +3431,22 @@ tr[data-properties~="new"]:not([data-properties~="replied"], [data-properties~="
    START-UP FADE
    ===================================================== */
 
+/* Hidden until the last open folder appears in a tab (title "Folder - Account"),
+   or until the timeout */
 @keyframes fb-fade-in {
 	from { opacity: 0; }
 	to { opacity: 1; }
 }
 
-@media (prefers-reduced-motion: no-preference) {
-	/* Main window: hidden while Thunderbird sets up, then fades in */
-		#messengerWindow > body {
-		animation: fb-fade-in var(--fb-startup-fade) cubic-bezier(0.33, 0, 0.67, 1) var(--fb-startup-delay) backwards;
-	}
+@keyframes fb-reveal {
+	to { opacity: 1; }
 }
 
-/* Windows 11 / Fluent 2 spinner (values from Fluent's Spinner component) */
+@keyframes fb-fade-out {
+	to { opacity: 0; visibility: hidden; }
+}
+
+/* Windows 11 / Fluent 2 spinner */
 @keyframes fb-spin {
 	to { rotate: 360deg; }
 }
@@ -3420,12 +3469,16 @@ tr[data-properties~="new"]:not([data-properties~="replied"], [data-properties~="
 	100% { transform: rotate(0deg); }
 }
 
-@keyframes fb-fade-out {
-	to { opacity: 0; }
-}
-
 @media (prefers-reduced-motion: no-preference) {
-	/* Loading spinner while the window is hidden */
+	/* Window content */
+	#messengerWindow > body {
+		animation:
+			fb-fade-in var(--fb-startup-fade) cubic-bezier(0.33, 0, 0.67, 1) var(--fb-startup-settle) both,
+			fb-reveal var(--fb-startup-fade) cubic-bezier(0.33, 0, 0.67, 1) var(--fb-startup-timeout) forwards;
+		animation-play-state: paused, running;
+	}
+
+	/* Spinner */
 	#messengerWindow > head {
 		--fb-spinner-stroke: 3px;
 		display: block !important;
@@ -3442,9 +3495,11 @@ tr[data-properties~="new"]:not([data-properties~="replied"], [data-properties~="
 			conic-gradient(transparent 105deg, white 105deg);
 		mask-composite: intersect;
 		animation:
-			fb-spin 1.5s linear 2,
-			fb-spinner-tail 1.5s cubic-bezier(0.33, 0, 0.67, 1) 2,
-			fb-fade-out var(--fb-startup-fade) cubic-bezier(0.33, 0, 0.67, 1) var(--fb-startup-delay) forwards;
+			fb-spin 1.5s linear infinite,
+			fb-spinner-tail 1.5s cubic-bezier(0.33, 0, 0.67, 1) infinite,
+			fb-fade-out var(--fb-startup-fade) cubic-bezier(0.33, 0, 0.67, 1) var(--fb-startup-settle) both,
+			fb-fade-out var(--fb-startup-fade) cubic-bezier(0.33, 0, 0.67, 1) var(--fb-startup-timeout) forwards;
+		animation-play-state: running, running, paused, running;
 	}
 
 	#messengerWindow > head > * {
@@ -3457,11 +3512,17 @@ tr[data-properties~="new"]:not([data-properties~="replied"], [data-properties~="
 		position: absolute;
 		inset: 0;
 		background-image: conic-gradient(currentColor 135deg, transparent 135deg);
-		animation: fb-spinner-tail-a 1.5s cubic-bezier(0.33, 0, 0.67, 1) 2;
+		animation: fb-spinner-tail-a 1.5s cubic-bezier(0.33, 0, 0.67, 1) infinite;
 	}
 
 	#messengerWindow > head::after {
 		animation-name: fb-spinner-tail-b;
+	}
+
+	/* Last folder is showing: release */
+	#messengerWindow:has(.tabmail-tab[label*=" - "]) > body,
+	#messengerWindow:has(.tabmail-tab[label*=" - "]) > head {
+		animation-play-state: running;
 	}
 }
 

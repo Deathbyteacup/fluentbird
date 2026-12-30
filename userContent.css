@@ -1,6 +1,6 @@
 /* FLUENTBIRD - A FLUENT DESIGN THEME FOR THUNDERBIRD  */
 /*     Created by Danny King - www.dannyking.co.uk     */
-/*            v2.0.0 RELEASE — userContent.css          */
+/*            v2.0.1 RELEASE — userContent.css          */
 /*        DISTRIBUTED UNDER THE MIT LICENSE            */
 /*  Icons: Fluent UI System Icons (Microsoft, MIT)      */
 
@@ -161,6 +161,28 @@
 	#addonsButton  > .sidebar-footer-icon     { mask-image: url("Icons/ic_fluent_puzzle_piece_20_regular.svg") !important; }
 
 	/* Account Settings */
+
+	/* Account Settings: Add Account, white icon */
+	#accountTreeCreateAccount {
+		background-image: none !important;
+		position: relative !important;
+	}
+
+	#accountTreeCreateAccount::after {
+		content: "" !important;
+		position: absolute !important;
+		inset-inline-start: var(--button-padding, 6px) !important;
+		top: 50% !important;
+		translate: 0 -50% !important;
+		width: var(--icon-size, 16px) !important;
+		height: var(--icon-size, 16px) !important;
+		background-color: currentColor !important;
+		mask-image: url("Icons/ic_fluent_add_20_regular.svg") !important;
+		mask-repeat: no-repeat !important;
+		mask-size: contain !important;
+		mask-position: center !important;
+		pointer-events: none !important;
+	}
 	#accounttree li > div {
 		border-radius: var(--fb-radius-sm) !important;
 		margin-inline: 4px !important;
