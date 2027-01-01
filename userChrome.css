@@ -549,11 +549,6 @@ tr.card-layout.children span.subject {
 	margin-left: 0 !important;
 }
 
-/* Unread indicator inline offset */
-#threadTree[rows="thread-card"] .card-layout td .card-container::before {
-	inset-inline-start: calc(var(--indicator-width) * 2 - var(--indicator-gap)) !important;
-}
-
 /* Remove row highlight behind cards */
 [is="tree-view-table-body"] tr.selected.current {
 	background-color: transparent !important;

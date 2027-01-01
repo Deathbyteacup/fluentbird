@@ -268,7 +268,7 @@
 
 	/* Remove top border on contacts list */
 	#cards[rows="ab-card-row"] {
-		border-top: 0px solid var(--splitter-color) !important;
+		border-top: none !important;
 	}
 
 	/* Button icons */
